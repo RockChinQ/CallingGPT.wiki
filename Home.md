@@ -1,1 +1,1 @@
-Welcome to the CallingGPT wiki!
+Welcome to wiki page of `CallingGPT`.
